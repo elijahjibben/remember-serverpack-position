@@ -1,6 +1,6 @@
-package dev.jibben.rsp.mixin;
+package dev.quikjay.rsp.mixin;
 
-import dev.jibben.rsp.ServerPacks;
+import dev.quikjay.rsp.ServerPacks;
 import net.minecraft.client.resources.server.DownloadedPackSource;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

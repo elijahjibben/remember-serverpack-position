@@ -1,6 +1,6 @@
-package dev.jibben.rsp.mixin;
+package dev.quikjay.rsp.mixin;
 
-import dev.jibben.rsp.ServerPacks;
+import dev.quikjay.rsp.ServerPacks;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl;
 import net.minecraft.client.multiplayer.ServerData;

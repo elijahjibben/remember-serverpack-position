@@ -1,9 +1,9 @@
-package dev.jibben.rsp.mixin;
+package dev.quikjay.rsp.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import dev.jibben.rsp.PackOrder;
-import dev.jibben.rsp.ServerPacks;
+import dev.quikjay.rsp.PackOrder;
+import dev.quikjay.rsp.ServerPacks;
 import net.minecraft.client.gui.screens.packs.PackSelectionModel;
 import net.minecraft.server.packs.repository.Pack;
 import org.spongepowered.asm.mixin.Final;

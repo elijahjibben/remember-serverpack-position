@@ -1,4 +1,4 @@
-package dev.jibben.rsp;
+package dev.quikjay.rsp;
 
 import net.minecraft.client.gui.screens.packs.PackSelectionModel;
 import net.minecraft.network.chat.Component;

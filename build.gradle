@@ -3,7 +3,7 @@ plugins {
 }
 
 version = "${mod_version}+mc${minecraft_version}"
-group = 'dev.jibben'
+group = 'dev.quikjay'
 
 repositories {
     mavenCentral()

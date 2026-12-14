@@ -1,7 +1,7 @@
-package dev.jibben.rsp.mixin;
+package dev.quikjay.rsp.mixin;
 
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
-import dev.jibben.rsp.ServerPacks;
+import dev.quikjay.rsp.ServerPacks;
 import net.minecraft.client.Options;
 import net.minecraft.server.packs.repository.PackRepository;
 import org.spongepowered.asm.mixin.Mixin;
