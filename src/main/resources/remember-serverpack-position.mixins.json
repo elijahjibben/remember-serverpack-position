@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.quikjay.rsp.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ConnectionMixin",
+    "DownloadedPackSourceMixin",
+    "PackRepositoryMixin",
+    "EntryMixin",
+    "SelectionMixin",
+    "OptionsMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
