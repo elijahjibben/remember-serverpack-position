@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "remember_serverpack_position",
+  "version": "${version}",
+  "name": "Remember Serverpack Position",
+  "description": "Remembers where you place server resource packs for each multiplayer address.",
+  "authors": ["elijahjibben"],
+  "contact": {
+    "sources": "https://github.com/elijahjibben/remember-serverpack-position",
+    "issues": "https://github.com/elijahjibben/remember-serverpack-position/issues"
+  },
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "mixins": ["remember-serverpack-position.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "breaks": {
+    "spu": "*",
+    "serverpackpriority": "*"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.jibben.rsp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ConnectionMixin",
+    "DownloadedPackSourceMixin",
+    "PackRepositoryMixin",
+    "EntryMixin",
+    "SelectionMixin",
+    "OptionsMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
