@@ -1,4 +1,4 @@
-package dev.jibben.rsp;
+package dev.quikjay.rsp;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -9,7 +9,7 @@ import java.nio.file.Path;
 import java.util.Arrays;
 import java.util.List;
 
-import static dev.jibben.rsp.PackOrder.Kind.*;
+import static dev.quikjay.rsp.PackOrder.Kind.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 class OrderTest {

@@ -1,4 +1,4 @@
-package dev.jibben.rsp;
+package dev.quikjay.rsp;
 
 import java.util.List;
 import java.util.Objects;

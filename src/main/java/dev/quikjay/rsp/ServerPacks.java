@@ -1,4 +1,4 @@
-package dev.jibben.rsp;
+package dev.quikjay.rsp;
 
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.server.packs.repository.Pack;
@@ -7,7 +7,7 @@ import net.minecraft.server.packs.repository.PackSource;
 
 import java.util.List;
 
-import static dev.jibben.rsp.PackOrder.Kind.*;
+import static dev.quikjay.rsp.PackOrder.Kind.*;
 
 /** Client-thread state. Configuration-phase pushes can precede the play connection. */
 public final class ServerPacks {

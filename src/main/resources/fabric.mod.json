@@ -4,10 +4,10 @@
   "version": "${version}",
   "name": "Remember Serverpack Position",
   "description": "Remembers where you place server resource packs for each multiplayer address.",
-  "authors": ["elijahjibben"],
+  "authors": ["quikjay"],
+  "icon": "assets/remember_serverpack_position/icon.png",
   "contact": {
-    "sources": "https://github.com/elijahjibben/remember-serverpack-position",
-    "issues": "https://github.com/elijahjibben/remember-serverpack-position/issues"
+    "homepage": "https://modrinth.com/mod/remember-serverpack-position"
   },
   "license": "GPL-3.0-only",
   "environment": "client",

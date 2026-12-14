@@ -1,8 +1,8 @@
-package dev.jibben.rsp.mixin;
+package dev.quikjay.rsp.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import dev.jibben.rsp.ServerPacks;
+import dev.quikjay.rsp.ServerPacks;
 import net.minecraft.client.gui.screens.packs.PackSelectionModel;
 import net.minecraft.server.packs.repository.Pack;
 import net.minecraft.server.packs.repository.PackRepository;

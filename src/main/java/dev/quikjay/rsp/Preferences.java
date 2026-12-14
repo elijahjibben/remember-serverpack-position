@@ -1,4 +1,4 @@
-package dev.jibben.rsp;
+package dev.quikjay.rsp;
 
 import com.google.common.net.HostAndPort;
 import com.google.gson.Gson;
